@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "vercel-mcp": {
+      "command": "node",
+      "args": [
+        "~/.claude-vercel-mcp/index.js"
+      ],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  },
+  "globalShortcut": "Command+Shift+C",
+  "theme": "auto",
+  "allowAnalytics": true
+}

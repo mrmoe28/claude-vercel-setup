@@ -1,0 +1,45 @@
+{
+  "name": "create-claude-vercel-setup",
+  "version": "1.0.0",
+  "description": "Automated setup tool for Claude CLI + Vercel integration",
+  "main": "index.js",
+  "bin": {
+    "create-claude-vercel-setup": "./index.js"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "claude",
+    "vercel",
+    "cli",
+    "setup",
+    "anthropic",
+    "mcp",
+    "automation"
+  ],
+  "author": "EKO Dev Apps",
+  "license": "MIT",
+  "dependencies": {
+    "inquirer": "^9.2.12",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "execa": "^5.1.1",
+    "fs-extra": "^11.1.1",
+    "axios": "^1.6.2",
+    "semver": "^7.5.4",
+    "commander": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ekodevapps/create-claude-vercel-setup.git"
+  },
+  "homepage": "https://github.com/ekodevapps/create-claude-vercel-setup#readme",
+  "bugs": {
+    "url": "https://github.com/ekodevapps/create-claude-vercel-setup/issues"
+  }
+}
